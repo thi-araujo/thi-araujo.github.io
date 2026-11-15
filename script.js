@@ -85,6 +85,14 @@ const PROJETOS = [
     statusType: "active",
   },
   {
+    nome: "NetGuard",
+    descricao:
+      "Sistema web que orquestra o firewall OPNsense pela API REST para bloquear redes sociais por segmento de rede, com exceções por dispositivo e data de expiração. Segue o modelo estado desejado → reconciliação: mostra o plano (diff) antes de aplicar, opera de forma idempotente e usa savepoint com rollback automático para não trancar a rede. Bloqueio em camadas (DNS pelo Unbound e aliases de firewall) com anti-burla (DNS forçado no gateway, bloqueio de DoT e DoH), scanner de dispositivos pela tabela ARP e leases DHCP do firewall e log de auditoria. Login com argon2, CSRF e rate limit, rodando em Docker atrás do Traefik.",
+    stack: ["Python", "FastAPI", "HTMX", "SQLite", "OPNsense API", "Docker", "Traefik"],
+    status: "Em desenvolvimento",
+    statusType: "active",
+  },
+  {
     nome: "Home Lab — AD + File Server",
     descricao:
       "Lab Hyper-V com Domain Controller (araujo.corp), File Server com 5 volumes via passthrough, GPOs de logon e drives, RDP/NLA e OPNsense router-on-a-stick com VLANs.",
