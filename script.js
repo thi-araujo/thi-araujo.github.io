@@ -33,6 +33,22 @@ const MEDALHAS = [
 
 const PROJETOS = [
   {
+    nome: "NET IP SCANNER",
+    descricao:
+      "Scanner de rede para aplicação web em FastAPI e Docker, publicada atrás do Traefik com HTTPS por CA interna. Varre 3 sub-redes (~760 hosts em ~20 s) identificando MAC, fabricante (OUI), portas e tipo de dispositivo, com o MAC das outras redes pela API do OPNsense. Mostra usuário logado e inventário via WinRM (conta de serviço sem admin) e tem terminal SSH no navegador, RDP, Wake-on-LAN, pastas compartilhadas e histórico em SQLite com alerta de dispositivos novos. Login com argon2, CSRF, rate limit e acesso restrito à rede de gerência.",
+    stack: ["Python", "FastAPI", "Docker", "Traefik", "SQLite", "WinRM", "OPNsense API"],
+    status: "Em desenvolvimento",
+    statusType: "active",
+  },
+  {
+    nome: "NetGuard",
+    descricao:
+      "Sistema web que orquestra o firewall OPNsense pela API REST para bloquear redes sociais por segmento de rede, com exceções por dispositivo e data de expiração. Segue o modelo estado desejado → reconciliação: mostra o plano (diff) antes de aplicar, opera de forma idempotente e usa savepoint com rollback automático para não trancar a rede. Bloqueio em camadas (DNS pelo Unbound e aliases de firewall) com anti-burla (DNS forçado no gateway, bloqueio de DoT e DoH), scanner de dispositivos pela tabela ARP e leases DHCP do firewall e log de auditoria. Login com argon2, CSRF e rate limit, rodando em Docker atrás do Traefik.",
+    stack: ["Python", "FastAPI", "HTMX", "SQLite", "OPNsense API", "Docker", "Traefik"],
+    status: "Em desenvolvimento",
+    statusType: "active",
+  },
+  {
     nome: "Firewall OPNsense em Rede Segmentada",
     periodo: "2026 — Atual",
     descricao:
@@ -75,22 +91,6 @@ const PROJETOS = [
     stack: ["Python", "CustomTkinter", "PowerShell", "WMI"],
     status: "Concluído",
     statusType: "done",
-  },
-  {
-    nome: "NET IP SCANNER",
-    descricao:
-      "Scanner de rede para aplicação web em FastAPI e Docker, publicada atrás do Traefik com HTTPS por CA interna. Varre 3 sub-redes (~760 hosts em ~20 s) identificando MAC, fabricante (OUI), portas e tipo de dispositivo, com o MAC das outras redes pela API do OPNsense. Mostra usuário logado e inventário via WinRM (conta de serviço sem admin) e tem terminal SSH no navegador, RDP, Wake-on-LAN, pastas compartilhadas e histórico em SQLite com alerta de dispositivos novos. Login com argon2, CSRF, rate limit e acesso restrito à rede de gerência.",
-    stack: ["Python", "FastAPI", "Docker", "Traefik", "SQLite", "WinRM", "OPNsense API"],
-    status: "Em desenvolvimento",
-    statusType: "active",
-  },
-  {
-    nome: "NetGuard",
-    descricao:
-      "Sistema web que orquestra o firewall OPNsense pela API REST para bloquear redes sociais por segmento de rede, com exceções por dispositivo e data de expiração. Segue o modelo estado desejado → reconciliação: mostra o plano (diff) antes de aplicar, opera de forma idempotente e usa savepoint com rollback automático para não trancar a rede. Bloqueio em camadas (DNS pelo Unbound e aliases de firewall) com anti-burla (DNS forçado no gateway, bloqueio de DoT e DoH), scanner de dispositivos pela tabela ARP e leases DHCP do firewall e log de auditoria. Login com argon2, CSRF e rate limit, rodando em Docker atrás do Traefik.",
-    stack: ["Python", "FastAPI", "HTMX", "SQLite", "OPNsense API", "Docker", "Traefik"],
-    status: "Em desenvolvimento",
-    statusType: "active",
   },
   {
     nome: "Home Lab — AD + File Server",
