@@ -155,6 +155,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/Twetter_Bot",
     imagem: "bot-bluesky.jpg",
   },
+  {
+    nome: "Jogo de Adivinhação",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Jogo de adivinhação de números com três níveis de dificuldade, dica de maior ou menor, termômetro de proximidade, barra que mostra a faixa possível diminuindo a cada palpite e ranking salvo por nível. Regras separadas da interface e testadas, inclusive a prova de que a busca binária sempre vence no nível difícil.",
+    stack: ["Python", "Tkinter", "unittest"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/NumberGuessingGame",
+    imagem: "jogo-adivinhacao.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
