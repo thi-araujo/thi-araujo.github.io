@@ -188,6 +188,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/Calculadora_Cientifica",
     imagem: "calculadora-cientifica.jpg",
   },
+  {
+    nome: "Visualizador de Dados",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Abre planilhas CSV ou Excel e monta gráficos de dispersão, linha, histograma, barras, boxplot, violino e correlação sem escrever código, além de desenhar funções matemáticas. Paleta categórica validada para daltonismo, limite de cores com grupo Outros, exportação em PNG, SVG e PDF e dados de exemplo fictícios. Nasceu de uma aula de Matplotlib, Seaborn e Plotly.",
+    stack: ["Python", "pandas", "Matplotlib", "Tkinter"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Data_Visualization",
+    imagem: "visualizador-dados.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
