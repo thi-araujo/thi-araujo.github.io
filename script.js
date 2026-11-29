@@ -177,6 +177,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/Script_Windows",
     imagem: "kit-suporte-ti.jpg",
   },
+  {
+    nome: "Calculadora Científica",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Calculadora com teclado científico, histórico e escrita no padrão brasileiro, fórmulas prontas (equação do 2º grau com raízes complexas, Pitágoras, trigonometria, áreas, velocidade média) e conversor de seis categorias de unidades. As expressões são avaliadas por árvore sintática, sem eval(), com limites contra cálculos que travariam o programa.",
+    stack: ["Python", "Tkinter", "ast", "unittest"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Calculadora_Cientifica",
+    imagem: "calculadora-cientifica.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
