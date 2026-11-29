@@ -819,6 +819,21 @@ code, .mono { font-family: var(--font-mono); font-size: 0.875em; }
 
 .project-card:hover { border-color: rgba(0, 212, 255, 0.3); transform: translateY(-3px); box-shadow: var(--shadow-card); }
 
+/* Captura de tela opcional (campo `imagem`), encostada nas bordas do card */
+.project-image {
+  display: block;
+  width: calc(100% + 2 * var(--space-xl));
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top left;
+  margin: calc(-1 * var(--space-xl)) calc(-1 * var(--space-xl)) var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+  border-radius: calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px) 0 0;
+  background: var(--color-bg-surface);
+}
+
 .project-header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-md); }
 .project-name { font-family: var(--font-mono); font-size: 1.1rem; font-weight: 700; color: var(--color-text-primary); }
 .project-desc { font-size: 0.9rem; color: var(--color-text-secondary); line-height: 1.65; flex: 1; margin-bottom: var(--space-lg); }
