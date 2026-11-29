@@ -100,6 +100,17 @@ const PROJETOS = [
     status: "Concluído",
     statusType: "done",
   },
+  {
+    nome: "Website Bloker",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Bloqueador de sites com interface gráfica para Windows, Linux e macOS. Bloqueia redes sociais pelo arquivo hosts em um horário de foco por dia da semana, alterando só o próprio bloco do arquivo (com backup do original), verificando permissão de administrador e limpando o cache de DNS. Lógica separada da interface e coberta por testes.",
+    stack: ["Python", "Tkinter", "hosts / DNS", "unittest"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Website_Bloker",
+    imagem: "website-bloker.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
@@ -122,6 +133,9 @@ function projectCardHTML(proj) {
     .map((s) => `<span class="badge badge-accent">${s}</span>`)
     .join("");
   const periodoHTML = proj.periodo ? `<p class="project-periodo">${proj.periodo}</p>` : "";
+  const imagemHTML = proj.imagem
+    ? `<img class="project-image" src="projetos/${proj.imagem}" alt="Tela do projeto ${proj.nome}" width="640" height="400" loading="lazy" />`
+    : "";
   const githubIconLink = proj.github
     ? `<a href="${proj.github}" class="project-link" aria-label="Ver código de ${proj.nome} no GitHub" target="_blank" rel="noopener noreferrer">${ICON_EXTERNAL}</a>`
     : "";
@@ -131,6 +145,7 @@ function projectCardHTML(proj) {
 
   return `
     <article class="project-card" role="listitem">
+      ${imagemHTML}
       <div class="project-header">
         <div>
           ${periodoHTML}
