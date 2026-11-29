@@ -144,6 +144,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/web_automation_and_information_search",
     imagem: "atualizador-precos.jpg",
   },
+  {
+    nome: "Bot para Bluesky",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Aplicativo para publicar, agendar, buscar e automatizar ações numa conta do Bluesky: curtir e repostar por palavra-chave, responder menções e seguir de volta, com limite de ações por rodada. Cliente do AT Protocol escrito só com a biblioteca padrão (renovação de token, links, hashtags e menções clicáveis), login por senha de app e testes com servidor simulado. Evolução de um bot de Twitter de 2022.",
+    stack: ["Python", "Tkinter", "AT Protocol", "REST"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Twetter_Bot",
+    imagem: "bot-bluesky.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
