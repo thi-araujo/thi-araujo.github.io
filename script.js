@@ -199,6 +199,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/Data_Visualization",
     imagem: "visualizador-dados.jpg",
   },
+  {
+    nome: "Leitor de NF-e",
+    periodo: "2023 · refeito em 2026",
+    descricao:
+      "Lê XMLs de notas fiscais eletrônicas e valida a chave de acesso (dígito verificador e coerência com a nota), CNPJ/CPF, códigos EAN e totais. Confere a entrada de mercadoria com leitor de código de barras e exporta CSV e PDF de conferência. Recusa XML com DOCTYPE ou ENTITY para se proteger de billion laughs e XXE.",
+    stack: ["Python", "Tkinter", "XML", "reportlab"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/LerXML",
+    imagem: "leitor-nfe.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
