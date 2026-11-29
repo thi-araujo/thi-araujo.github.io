@@ -111,6 +111,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/Website_Bloker",
     imagem: "website-bloker.jpg",
   },
+  {
+    nome: "Cronômetro e Timer",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Cronômetro com voltas e timer regressivo com alarme numa interface gráfica. Destaca a volta mais rápida e a mais lenta, tem atalhos de teclado, atalhos de Pomodoro e anel de progresso, e mede o tempo com relógio monotônico para não errar se o horário do sistema mudar. Lógica testada com relógio simulado.",
+    stack: ["Python", "Tkinter", "unittest"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Cronometro_",
+    imagem: "cronometro.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
