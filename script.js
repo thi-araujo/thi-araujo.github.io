@@ -133,6 +133,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/Despertador",
     imagem: "despertador.jpg",
   },
+  {
+    nome: "Atualizador de Preços",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Recalcula em reais os preços de produtos comprados em dólar, euro ou libra a partir de uma planilha Excel ou CSV. Busca a cotação do dia na AwesomeAPI, com a PTAX do Banco Central como reserva, aceita cotação digitada quando não há internet e exporta uma planilha formatada que registra a origem de cada cotação. Substituiu uma versão que lia o Google com Selenium.",
+    stack: ["Python", "Tkinter", "openpyxl", "APIs REST"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/web_automation_and_information_search",
+    imagem: "atualizador-precos.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
