@@ -122,6 +122,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/Cronometro_",
     imagem: "cronometro.jpg",
   },
+  {
+    nome: "Despertador",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Despertador para o computador com vários alarmes, nome e repetição por dia da semana, soneca e janela de alarme por cima das outras. Não perde alarmes se a verificação atrasar, ignora os que passaram com o computador suspenso e salva tudo em JSON. Regras testadas com datas fixas.",
+    stack: ["Python", "Tkinter", "JSON", "unittest"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Despertador",
+    imagem: "despertador.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
