@@ -210,6 +210,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/LerXML",
     imagem: "leitor-nfe.jpg",
   },
+  {
+    nome: "Relatório de Vendas por E-mail",
+    periodo: "2024 · refeito em 2026",
+    descricao:
+      "Lê a planilha de vendas, calcula faturamento, ticket médio e produtos campeões e envia o resumo por SMTP com TLS e senha de app (nunca salva), ou gera um .eml para abrir no Outlook. Tem modo de linha de comando para agendamento e testes que fazem um envio real a um servidor SMTP local. Substituiu uma automação com pyautogui que clicava em coordenadas fixas da tela.",
+    stack: ["Python", "Tkinter", "SMTP", "openpyxl"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Automazicao_de_tarefas_envio_email",
+    imagem: "relatorio-vendas-email.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
