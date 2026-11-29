@@ -166,6 +166,17 @@ const PROJETOS = [
     github: "https://github.com/thi-araujo/NumberGuessingGame",
     imagem: "jogo-adivinhacao.jpg",
   },
+  {
+    nome: "Kit de Suporte TI",
+    periodo: "2022 · refeito em 2026",
+    descricao:
+      "Ferramenta de suporte técnico para Windows que verifica firewall, UAC, SmartScreen, antivírus e atualizações e religa o que estiver desligado, gera relatório para chamados, aplica ajustes reversíveis (Numlock, pesquisa sem Bing, impressoras, extensões de arquivo) e mapeia unidades e atalhos a partir de um JSON. Versão segura de um menu .bat antigo que desativava proteções; testada com registro e PowerShell simulados.",
+    stack: ["Python", "Tkinter", "winreg", "PowerShell"],
+    status: "Concluído",
+    statusType: "done",
+    github: "https://github.com/thi-araujo/Script_Windows",
+    imagem: "kit-suporte-ti.jpg",
+  },
 ];
 
 // ------------------------------------------------------------
