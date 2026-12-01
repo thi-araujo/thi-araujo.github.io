@@ -50,12 +50,12 @@ const PROJETOS = [
   },
   {
     nome: "Firewall OPNsense em Rede Segmentada",
-    periodo: "2026 — Atual",
+    periodo: "2026",
     descricao:
       "Instalação e configuração de firewall OPNsense com segmentação de rede em VLANs, regras de firewall entre segmentos, DHCP por VLAN e bloqueio de tráfego baseado em domínio, aplicando conceitos de defesa em profundidade, controle de acesso e monitoramento de tráfego em ambiente próprio de estudo.",
     stack: ["OPNsense", "VLANs", "DHCP", "Firewall"],
-    status: "Em andamento",
-    statusType: "active",
+    status: "Concluído",
+    statusType: "done",
   },
   {
     nome: "Projeto de Automação com Python",
