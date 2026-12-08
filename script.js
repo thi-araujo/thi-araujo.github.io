@@ -95,7 +95,7 @@ const PROJETOS = [
   {
     nome: "Home Lab — AD + File Server",
     descricao:
-      "Lab Hyper-V com Domain Controller (araujo.corp), File Server com 5 volumes via passthrough, GPOs de logon e drives, RDP/NLA e OPNsense router-on-a-stick com VLANs.",
+      "Lab Hyper-V com Domain Controller, File Server com 5 volumes via passthrough, GPOs de logon e drives, RDP/NLA e OPNsense router-on-a-stick com VLANs.",
     stack: ["Hyper-V", "Windows Server", "OPNsense", "Active Directory"],
     status: "Concluído",
     statusType: "done",
